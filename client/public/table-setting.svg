@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none">
+  <defs>
+    <linearGradient id="cloth" x1="86" y1="20" x2="274" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDEACF"/>
+      <stop offset="1" stop-color="#B9D2A4"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="142" y1="38" x2="218" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#F1EBDD"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="120" rx="14" fill="#F2F6EC"/>
+  <rect x="22" y="46" width="36" height="28" rx="9" fill="#D9C6A7"/>
+  <rect x="302" y="46" width="36" height="28" rx="9" fill="#D9C6A7"/>
+  <rect x="161" y="5" width="38" height="23" rx="8" fill="#D9C6A7"/>
+  <rect x="161" y="92" width="38" height="23" rx="8" fill="#D9C6A7"/>
+  <ellipse cx="180" cy="60" rx="119" ry="48" fill="#A4BD8E"/>
+  <ellipse cx="180" cy="56" rx="119" ry="46" fill="url(#cloth)"/>
+  <ellipse cx="180" cy="58" rx="39" ry="31" fill="#D4C4A5"/>
+  <ellipse cx="180" cy="55" rx="39" ry="31" fill="url(#plate)"/>
+  <ellipse cx="180" cy="55" rx="29" ry="22" stroke="#D8D0C0" stroke-width="2"/>
+  <path d="M110 39v34M102 39v12m16-12v12m-8 0v22" stroke="#718B5E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M250 39v34m0-34c8 7 8 17 0 22" stroke="#718B5E" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="181" cy="55" r="8" fill="#D8B77A"/>
+  <path d="M176 55c3-5 7-5 10 0-3 5-7 5-10 0Z" fill="#89A96E"/>
+  <circle cx="182" cy="54" r="2" fill="#F7EBCB"/>
+</svg>

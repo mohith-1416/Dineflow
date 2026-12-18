@@ -1,0 +1,17 @@
+# Environment files may contain database, JWT, admin, and payment credentials.
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated output.
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+coverage/
+
+# Local editor and operating-system files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
